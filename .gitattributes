@@ -1,0 +1,8 @@
+*.sh text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.spec text eol=lf
+*.md text eol=lf
+*.vdf text eol=lf
+*.dll binary
+*.so binary
